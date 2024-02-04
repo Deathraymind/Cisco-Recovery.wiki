@@ -1,4 +1,3 @@
-Certainly, here's a step-by-step documentation on how to recover a Cisco device using ROM Monitor (ROMMON) mode:
 
 ## Recovering a Cisco Device with ROMMON Mode
 
